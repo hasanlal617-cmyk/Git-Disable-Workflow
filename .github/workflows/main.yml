@@ -1,0 +1,12 @@
+name: Disable Workflow
+
+on:
+push:
+branches: [main]
+jobs:
+  disable:
+  run-on:ubuntu-latest
+
+  steps:
+  -name:Hasan
+  run:echo "Disable Workflow Video Devops"
